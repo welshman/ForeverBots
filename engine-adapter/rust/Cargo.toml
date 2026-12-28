@@ -8,7 +8,7 @@ publish = false
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-forever-engine = { git = "https://github.com/sage3648/mythicsim-forever-engine.git", rev = "2ec581b3d98926a6bd3a29684875fc38069940cf" }
+forever-engine = { git = "https://github.com/sage3648/mythicsim-forever-engine.git", rev = "6015392c959a49aa58511789a14aaa20ead7cc26" }
 serde_json = { version = "1", features = ["float_roundtrip"] }
 wasm-bindgen = "0.2"
 
